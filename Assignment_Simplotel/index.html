@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OrderFood</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#food">Food</a></li>
+        <li><a href="#restaurant">Restaurant</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <div class="menu-icon">
+        <img src="Images/menu-bar.png" alt="Menu">
+      </div>
+    </nav>
+  </header>
+
+ 
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>LOREM IPSUM</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Vivamus id est vitae dolor rhoncus tristique. 
+        Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros.
+        Donec dictum luctus quam ut tristique.Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Vivamus id est vitae dolor rhoncus tristique. 
+        Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros.
+        Donec dictum luctus quam ut tristique.
+      </p>
+      <button class="btn">Click Me</button>
+    </div>
+    <div class="hero-img">
+      <img src="Images/pexels-robin-stickel-70497.jpg" alt="Burger and Fries">
+    </div>
+  </section>
+
+  <section class="food-section" id="food">
+    <div class="food-gallery">
+      <div class="food-img">
+        <img src="Images/pexels-eva-bronzini-6141651.jpg" alt="Street Restaurant">
+      </div>
+      <div class="food-img">
+        <img src="Images/pexels-mister-mister-3434523.jpg" alt="Burger Dish">
+      </div>
+      <div class="food-img">
+        <img src="Images/pexels-mister-mister-3434523.jpg" alt="Restaurant Dish">
+      </div>
+    </div>
+    <div class="food-text">
+      <small>LOREM IPSUM</small>
+      <h2>LOREM IPSUM SET ADEMIR</h2>
+      <a href="#" class="food-link">
+        Click <img src="Images/icons8-arrow-30.png" alt="Arrow">
+      </a>
+    </div>
+  </section>
+
+  <script>
+  
+    const menuIcon = document.querySelector('.menu-icon');
+    const navLinks = document.querySelector('.nav-links');
+
+    menuIcon.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
